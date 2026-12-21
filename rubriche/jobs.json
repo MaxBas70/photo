@@ -1,0 +1,44 @@
+[
+  {
+    "brand": "tophost",
+    "channel": "fb",
+    "slug": "nerd-006-2026-12-21",
+    "series": "NERD SENZA SPERANZA #06",
+    "title": "Il mistero degli errori PHP"
+  },
+  {
+    "brand": "tophost",
+    "channel": "ig",
+    "slug": "nerd-006-2026-12-21",
+    "series": "NERD SENZA SPERANZA #06",
+    "title": "Il mistero degli errori PHP"
+  },
+  {
+    "brand": "tophost",
+    "channel": "pin",
+    "slug": "nerd-006-2026-12-21",
+    "series": "NERD SENZA SPERANZA #06",
+    "title": "Il mistero degli errori PHP"
+  },
+  {
+    "brand": "misterdomain",
+    "channel": "fb",
+    "slug": "server-side-006-2026-12-21",
+    "series": "SERVER SIDE #06",
+    "title": "Ripristina solo quello che serve"
+  },
+  {
+    "brand": "tophost",
+    "channel": "li",
+    "slug": "dev-notes-002-2026-12-21",
+    "series": "DEV NOTES #02",
+    "title": "Debug PHP in produzione"
+  },
+  {
+    "brand": "misterdomain",
+    "channel": "li",
+    "slug": "dev-notes-002-2026-12-21",
+    "series": "DEV NOTES #02",
+    "title": "Ripristino selettivo dei backup"
+  }
+]
