@@ -32,8 +32,8 @@ def render(job):
     for line in lines:
         d.text((60,y),line,font=f,fill=fg); y+=size+15
     if brand=="tophost":
-        asset=ROOT/"assets"/job.get("mascot","mascot.webp")
-        if asset.parent.resolve()!=(ROOT/"assets").resolve(): raise ValueError("Invalid asset")
+        asset=ROOT/"assets"/job["mascot"] if "mascot" in job else ROOT.parent/"PAPPAGALLO-Recuperato.jpg"
+        if asset.resolve()!=(ROOT.parent/"PAPPAGALLO-Recuperato.jpg").resolve() and asset.parent.resolve()!=(ROOT/"assets").resolve(): raise ValueError("Invalid asset")
         mascot=Image.open(asset).convert("RGBA")
         mascot.thumbnail((w-120,h-y-100))
         im.paste(mascot,((w-mascot.width)//2,y+25),mascot)
