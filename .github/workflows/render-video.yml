@@ -1,0 +1,33 @@
+name: Render social video
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - production/job.json
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare assets
+        run: |
+          mkdir -p production/public
+          cp rubriche/assets/logo-*.webp production/public/
+          if [ -f rubriche/assets/mascot.webp ]; then cp rubriche/assets/mascot.webp production/public/; fi
+      - name: Install dependencies
+        working-directory: production
+        run: npm install --no-audit --no-fund
+      - name: Render
+        working-directory: production
+        run: npm run render
+      - uses: actions/upload-artifact@v4
+        with:
+          name: social-video
+          path: production/out/social.mp4
+          if-no-files-found: error
