@@ -1,0 +1,14 @@
+{
+  "name": "social-production",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.jsx Social out/social.mp4 --props=job.json"
+  },
+  "dependencies": {
+    "remotion": "4.0.300",
+    "@remotion/cli": "4.0.300",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
